@@ -1,0 +1,256 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #1a1a1a;
+  color: white;
+  font-family: Arial, sans-serif;
+  background-image: url('portfolio bg.jpg');
+  background-size: cover;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+header {
+  background-color: #111;
+  padding: 20px 0;
+}
+
+header 
+{
+  position: fixed; 
+  top: 0;          
+  left: 0;
+  width: 100%;   
+  z-index: 1000;   
+  background-color: #111;
+  padding: 20px 0;
+}
+
+
+body {
+  padding-top: 80px; 
+}
+
+.container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 90%;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.logo {
+  font-size: 24px;
+  color: #00d8ff;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  padding: 5px 10px;
+}
+
+nav a:hover{
+    color:#00d8ff;
+}
+
+nav a.active {
+  color: #00d8ff;
+}
+
+.block {
+  padding: 40px 20px;
+  max-width: 900px;
+  margin: auto;
+}
+
+.block h2 {
+  color: #00d8ff;
+  margin-bottom: 10px;
+}
+
+.home {
+  text-align: center;
+  padding-top: 60px;
+}
+
+#education {
+  padding: 40px 20px;
+}
+
+.education-item {
+  background-color: #222;
+  padding: 20px;
+  border-radius: 8px;
+  margin-top: 15px;
+}
+
+.education-item h3 {
+  color: #00d8ff;
+  margin-bottom: 10px;
+}
+
+.education-item p {
+  margin-bottom: 8px;
+  color: #ddd;
+}
+
+.education-item strong {
+  color: #fff;
+}
+
+/* Skills List Hover Effects */
+.skill-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.skill-list li {
+  background-color: #00d8ff;
+  color: white;
+  padding: 8px 15px;
+  border-radius: 20px;
+  list-style: none;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+  cursor: default;
+  border: 1px solid transparent;
+}
+
+.skill-list li:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 8px rgba(0, 216, 255, 0.3);
+  background-color: #007bff;
+  border-color: #fff;
+}
+
+.skill-list li::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: linear-gradient(
+    to bottom right,
+    rgba(255, 255, 255, 0.3),
+    rgba(255, 255, 255, 0)
+  );
+  transform: rotate(30deg);
+  transition: all 0.5s ease;
+  opacity: 0;
+}
+
+.skill-list li:hover::before {
+  animation: shine 1.5s ease;
+}
+
+
+/* Project Card Hover Effects */
+.projects {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.project-card {
+  background-color: #222;
+  padding: 20px;
+  border-radius: 8px;
+  flex: 1 1 250px;
+  transition: all 0.3s ease;
+  border: 1px solid #333;
+  cursor: pointer;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0, 216, 255, 0.2);
+  border-color: #00d8ff;
+}
+
+.project-card h3 {
+  color: #fff;
+  transition: color 0.3s ease;
+  margin-bottom: 10px;
+}
+
+.project-card:hover h3 {
+  color: #00d8ff;
+}
+
+.project-card p {
+  color: #ddd;
+  transition: color 0.3s ease;
+  line-height: 1.5;
+}
+
+.project-card:hover p {
+  color: #fff;
+}
+  
+
+/* Footer Styles */
+footer {
+  background-color: #111;
+  color: white;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.footer-contact {
+  max-width: 600px;
+  margin: 0 auto 30px;
+}
+
+.footer-contact h3 {
+  color: #00d8ff;
+  margin-bottom: 15px;
+}
+
+.footer-contact p {
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.footer-social {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.footer-social a {
+  color: #00d8ff;
+  font-size: 1.5rem;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.footer-social a:hover {
+  color: #ffffff;
+  background-color: rgba(0, 216, 255, 0.2);
+}
+
+

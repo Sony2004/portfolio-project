@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Rajesh | Portfolio</title>
+  <link rel="stylesheet" href="Styleportfolio.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <div class="overlay"></div>
+
+  <header>
+    <div class="container">
+      <h1 class="logo">Rajesh</h1>
+      <nav>
+        <ul>
+          <li><a class="active">Home</a></li>
+          <li><a>About</a></li>
+          <li><a>Skills</a></li>
+          <li><a>Projects</a></li>
+          <li><a>Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="block home">
+    <div class="content">
+      <h2 id="typed-intro"></h2>
+      <p>Web Developer | Designer | Learner</p>
+    </div>
+  </div>
+
+  <div class="block">
+    <h2>About Me</h2>
+    <p>Im a passionate web developer who loves building beautiful and functional websites.</p>
+  </div>
+
+  <div class="block" id="education">
+  <h2>Education</h2>
+  <div class="education-item">
+    <h3>Bachelor of Computer Application (BCA)</h3>
+    <p class="institution">Manomaniam University in tirunelveli</p>
+    <p class="duration">2022 - 2025</p>
+    <p class="cgpa">CGPA: 6.7</p>
+  </div>
+</div>
+
+  <div class="block">
+    <h2>Skills</h2>
+    <ul class="skill-list">
+      <li>HTML</li>
+      <li>CSS</li>
+      <li>JavaScript</li>
+      <li>python</li>
+      <li>Bootstarp</li>
+      <li>My-sql</li>
+    </ul>
+  </div>
+
+  <div class="block">
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="project-card">
+        <h3>Portfolio Website</h3>
+        <p>A responsive personal portfolio site built with HTML, CSS and also i used
+           font-awesome for unique icon but it can be upgradable in future by JavaScript make it even more versitile.</p>
+      </div>
+      <div class="project-card">
+        <h3>Hospital management</h3>
+        <p>A website maintain hospital management. That contain doctor login, patient login,
+           management login like versa. book the appointment cancel it and check the time of the appointment.</p>
+      </div>
+    </div>
+  </div>
+
+
+
+  <footer>
+    <div class="footer-contact">
+      <h3>Contact details</h3>
+      <p><i class="fas fa-envelope"></i> bettarajesh45@example.com</p>
+      <div class="footer-social">
+        <a href="https://github.com/Sony2004">
+          <i class="fab fa-github"></i>
+        </a>
+        <a href="https://www.linkedin.com/in/shanmuga-rajesh-47505b383/">
+          <i class="fab fa-linkedin-in"></i>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+<script>
+const introText = "Hello, I'm Rajesh";
+let charIndex = 0;
+const typingSpeed = 80; // milliseconds
+
+function typeIntro() {
+  if (charIndex < introText.length) {
+    document.getElementById("typed-intro").textContent += introText.charAt(charIndex);
+    charIndex++;
+    setTimeout(typeIntro, typingSpeed);
+  }
+}
+window.addEventListener('DOMContentLoaded', typeIntro);
+
+// for my email copying.
+const email = document.querySelector('.fa-envelope').parentNode;
+email.style.cursor = 'pointer';
+
+email.addEventListener('click', () => 
+{
+  navigator.clipboard.writeText('bettarajesh45@example.com');
+  email.innerHTML = '<i class="fas fa-check"></i> Email Copied!';
+  setTimeout(() => 
+  {
+    email.innerHTML = '<i class="fas fa-envelope"></i> bettarajesh45@example.com';
+  }, 2000);
+});
+</script>
+
+</body>
+</html>
